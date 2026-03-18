@@ -1,8 +1,77 @@
-body {
-  padding: 50px;
-  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+
+  /* Fundo grama */
+  background: linear-gradient(180deg, #56ab2f, #134e13);
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
 }
 
-a {
-  color: #00B7FF;
+/* Caixa principal */
+.container{
+  background: rgba(0,50,0,0.5);
+  padding:40px;
+  border-radius:20px;
+  box-shadow: 0 0 30px lime;
+  max-width:600px;
+}
+
+/* Título */
+h1{
+  font-size:60px;
+  color:#b6ff7a;
+  text-shadow:
+    3px 3px 0 #1b5e20,
+    6px 6px 15px lime;
+}
+
+/* Texto */
+p{
+  font-size:20px;
+}
+
+/* Imagem Pokémon */
+.pokemon-img{
+  width:250px;
+  margin:20px 0;
+  filter: drop-shadow(0 0 20px lime);
+  transition:0.4s;
+}
+
+.pokemon-img:hover{
+  transform:scale(1.1) rotate(-3deg);
+}
+
+/* Inputs */
+.input{
+  padding:15px;
+  border-radius:10px;
+  border:none;
+  width:250px;
+  font-size:16px;
+  text-align:center;
+}
+
+/* Botão */
+button{
+  background: linear-gradient(45deg, #7ed957, #2e7d32);
+  border:none;
+  padding:15px 30px;
+  font-size:18px;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px lime;
 }
