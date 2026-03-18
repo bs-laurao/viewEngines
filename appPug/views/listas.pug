@@ -1,0 +1,30 @@
+extends layout
+
+block content
+  .container
+    h1= title
+
+    h2 Pokémons
+    ul
+      each p in pokemons
+        li= p
+
+    h2 Tipos
+    ul
+      each t in tipos
+        li= t
+
+    h2 Cidades
+    ul
+      each c in cidades
+        li= c
+
+    h2 Itens
+    ul
+      each i in itens
+        li= i
+
+    h2 Treinadores
+    ul
+      each tr in treinadores
+        li= tr

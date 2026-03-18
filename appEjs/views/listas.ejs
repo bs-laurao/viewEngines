@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1><%= title %></h1>
+
+  <h2>Pokémons</h2>
+  <ul>
+    <% pokemons.forEach(function(p){ %>
+      <li><%= p %></li>
+    <% }) %>
+  </ul>
+
+  <h2>Tipos</h2>
+  <ul>
+    <% tipos.forEach(function(t){ %>
+      <li><%= t %></li>
+    <% }) %>
+  </ul>
+
+  <h2>Cidades</h2>
+  <ul>
+    <% cidades.forEach(function(c){ %>
+      <li><%= c %></li>
+    <% }) %>
+  </ul>
+
+  <h2>Itens</h2>
+  <ul>
+    <% itens.forEach(function(i){ %>
+      <li><%= i %></li>
+    <% }) %>
+  </ul>
+
+  <h2>Treinadores</h2>
+  <ul>
+    <% treinadores.forEach(function(tr){ %>
+      <li><%= tr %></li>
+    <% }) %>
+  </ul>
+
+</div>
+
+</body>
+</html>

@@ -7,6 +7,7 @@ var logger = require('morgan');
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 var piplupRouter = require('./routes/piplup');
+var listasRouter = require('./routes/listas');
 
 var app = express();
 
@@ -23,6 +24,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/piplup', piplupRouter);
+app.use('/listas', listasRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
